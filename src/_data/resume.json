@@ -192,7 +192,6 @@
         {
           "for": [
             "support",
-            "product",
             "federal"
           ],
           "text": "Help Dalton run the catering side (D-Ray Catering): turned his catering guide into data that prints the tri-fold he hands to clients and the two-page PDF he emails, and built the website's catering request form."
@@ -262,7 +261,8 @@
         },
         {
           "for": [
-            "federal"
+            "federal",
+            "product"
           ],
           "text": "Fixed edge cases found by working service: Square marks counter orders complete when paid, cuts ticket names at 30 characters, and sends DoorDash Storefront pickups like deliveries; each fix is dated in the board's README."
         },
@@ -453,7 +453,7 @@
   ],
   "certifications": [
     {
-      "_note": "In progress per Mitch, 2026-11-08. When he passes: change to \"CompTIA Security+ (SY0-801), <Month Year>\" here and in CareerWork/FACTS.md.",
+      "_note": "In progress per Mitch, 2026-11-08. Exam moved from December 2026 to February 2027 on 2026-11-26; he studies with Professor Messer's SY0-701 videos and the version isn't decided, so the line leaves the exam code out. When he passes: change to \"CompTIA Security+, <Month Year>\" here and in CareerWork/FACTS.md.",
       "for": [
         "platform",
         "backend",
@@ -462,7 +462,7 @@
         "federal",
         "admin"
       ],
-      "text": "CompTIA Security+ (SY0-801), in progress, exam expected December 2026"
+      "text": "CompTIA Security+, in progress, exam expected February 2027"
     }
   ]
 }
